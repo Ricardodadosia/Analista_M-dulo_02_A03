@@ -10,8 +10,8 @@ engine = create_engine(
 )
 
 query1 = "SELECT * FROM cadastro_produtos "
-query2 = "SELECT * FROM cadastro_clientes
-where  
+query2 = ""
+  
 
 df_produtos = pd.read_sql(query1, engine)
 print(df_produtos)
